@@ -35,7 +35,7 @@ Após a aquisição dos materiais, executamos a implementação da infraestrutur
 
 | Configuração do MESH | Ferramentas Utilizadas | Produção de Cabeamento | Verificação de Cabos |
 | :---: | :---: | :---: | :---: |
-| <img src="./assets/configuracao-mesh.jpeg" alt="Dispositivo MESH sendo configurado" width="220"/> | <img src="./assets/ferramentas-rede.jpeg" alt="Ferramentas utilizadas no projeto de rede" width="220"/> | <img src="./assets/producao-cabeamento.jpeg" alt="Produção e montagem do cabeamento" width="220"/> | <img src="./assets/verificacao-cabos.jpeg" alt="Verificação e teste de cabos de rede" width="220"/> |
+| <img src="./assents/configuracao-mesh.jpeg" alt="Dispositivo MESH sendo configurado" width="220"/> | <img src="./assents/ferramentas-rede.jpeg" alt="Ferramentas utilizadas no projeto de rede" width="220"/> | <img src="./assents/producao-cabeamento.jpeg" alt="Produção e montagem do cabeamento" width="220"/> | <img src="./assents/verificacao-cabos.jpeg" alt="Verificação e teste de cabos de rede" width="220"/> |
 | *Configuração da rede MESH* | *Kit de ferramentas de rede* | *Confecção e organização de cabos* | *Testes de conectividade e continuidade* |
 
 ---
