@@ -56,4 +56,4 @@ Após a aquisição dos materiais, executamos a implementação da infraestrutur
 
 ###  Impacto e Aprendizado
 
-Essa experiência proporcionou a aplicação prática de conhecimentos em **redes, infraestrutura e trabalho em equipe**, além de contribuir diretamente para a melhoria do acesso à tecnologia em uma instituição de grande impacto social como a **Fundação Toque**.
+Colocar em prática os meus conhecimentos em redes, infraestrutura e trabalho em equipe foi um marco na minha trajetória. A experiência só reforçou ainda mais o meu gosto pessoal por essa parte da tecnologia. Ao mesmo tempo, trabalhar na **Fundação Toque** me fez sentir profundamente útil e importante, por saber que o nosso esforço técnico ajudou a fortalecer a infraestrutura de um espaço tão necessário e transformador.
